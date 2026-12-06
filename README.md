@@ -165,6 +165,7 @@ nano ~/.config/pipewire/pipewire.conf.d/ac3-sink.conf
 context.objects = [
   {
     factory = adapter
+    flags = [ nofail ]
     args = {
       factory.name     = api.alsa.pcm.sink
       node.name        = TV_AC3
